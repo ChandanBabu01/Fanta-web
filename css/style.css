@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+@font-face {
+    font-family: Product Sans;
+    src: url(Fonts/Product\ Sans\ Regular.ttf);
+}
+@font-face {
+    font-family: Product Sans B;
+    src: url(Fonts/Product\ Sans\ Bold.ttf);
+}
+
+.container{
+    background:linear-gradient(150deg, rgb(255, 166, 0), rgb(255, 94, 0));
+
+    height: 100vh;
+    width: 100%;
+}
+.navbar{
+    height: 70px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.logo img{
+    height: 60px;
+}
+.menu ul{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 19px;
+    color: black;
+    list-style-type: none;
+}
+.menu ul li{
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 40px  rgb(172, 172, 172);
+}
+
+.toggle i{
+    font-size: 40px;
+    color: white;
+}
+
+
+/* Hero Start */
+
+.hero{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100vh;
+    position: relative;
+}
+.hero h1{
+    font-size: 50vh;
+    color: white;
+    font-family: Product Sans B;
+}
+.hero #fanta{
+    position: absolute;
+    width: 95vh;
+    z-index: 2;
+}
+.hero #orange-cut{
+    position: absolute;
+    width: 35vh;
+    top: 13px;
+    left: 32%;
+}
+.hero #orange{
+    position: absolute;
+    width: 40vh;
+    z-index: 3;
+    bottom: 6%;
+    right: 32%;
+}
+.hero #leaf{
+    width: 40vh;
+    position: absolute;
+    top: 55px;
+    left: 0;
+    transform: rotate(65deg);
+}
+.hero #leaf2{
+    width: 40vh;
+    position: absolute;
+    right: 9%;
+    bottom: 4%;
+    transform: rotate(-75deg);
+}
+.hero #coconut-leaf{
+    position: absolute;
+    right: 0;
+    top: 10px;
+}
+
+
+/* hero section 2 */
+.hero-outer{
+    height: 100vh;
+    width: 100%;
+    margin-top: -5.6%;
+    display: flex;
+    background-color:#dd2828;
+}
+.hero-inner1{
+    height: 100vh;
+    width:50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.hero-inner1 svg{
+    height: 80vh;
+    transform: rotateX(70deg);
+    position: absolute;
+    top: 40%;
+}
+.hero-inner2{
+    height: 100vh;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    padding: 40px;
+}
+.hero-inner2 h1{
+    padding: 20px;
+    font-family: Product Sans B;
+
+}
+.hero-inner2 p{
+    padding: 10px;
+    text-align: justify;
+    font-family: Product Sans ;
+    line-height: 30px;
+    font-size: 20px;
+}
+/* hero section end */
+/* second section  */
+.second{
+    height: 120vh;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background:linear-gradient(150deg, rgb(255, 166, 0), rgb(255, 94, 0));
+
+
+}
+.second .card{
+    height: 95vh;
+    width: 30%;
+    background-color: white;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.second .card .orange-coca{
+    height: 40vh;
+    position: absolute;
+    top: -20%;
+}
+.second .card .coca{
+    height: 80vh;
+    position: absolute;
+    top: -2%;
+}
+.second .card .pepsi{
+    height: 90vh;
+    position: absolute;
+    top: -5%;
+}
+.second .card h1{
+    position: absolute;
+    top: 83%;
+}
+.second .card button{
+    position: absolute;
+    padding: 11px  35px;
+    border: 1.3px salmon solid;
+    top: 90%;
+    border-radius: 20px;
+    &:hover{
+        color: white;
+        background-color: rgb(255, 166, 0);
+    }
+    
+}
+/* second section end */
+/* third section  */
+.third{
+    height: 120vh;
+    width: 100%;
+    display: flex;
+    background-color: #dd2828;
+    position: relative;
+}
+.third-one{
+    height: 120vh;
+    width: 50%;
+}
+.third-one #fantaimg{
+    height: 65vh;
+    position: absolute;
+    left: 0;
+    top: 80px;
+    transform: rotate(90deg);
+}
+.third-one  #fanta-glass{
+    height: 70vh;
+    position: absolute;
+    top: 43vh;
+    right: 50%;
+}
+.third-two{
+    height: 120vh;
+    width: 50%;
+    font-size: 20px;
+    color: white;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    flex-direction: column;
+    position: absolute;
+    top: 30px;
+    right: 0;
+}
+.third-two h1{
+    text-align: center;
+}
+
+/* third section end */
+/* footer section  */
+.footer{
+    /* height: 15vh; */
+    width: 100%;
+       background:linear-gradient(150deg, rgb(255, 166, 0), rgb(255, 94, 0));
+    text-align: center;
+    font-size: 20px;
+    padding: 10px 0px ;
+    color:white;
+}
+/* footer section end */
